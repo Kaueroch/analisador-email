@@ -19,3 +19,6 @@ Thumbs.db
 #Enviroment
 .env
 .env.*
+src/main/resources/client_secret_168527862138-vn1lio1bvpbqf891umu84mhrm7kvdlam.apps.googleusercontent.com.json
+tokens/
+src/main/resources/credentials.json
