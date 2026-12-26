@@ -1,9 +1,9 @@
 # analisador-email
 
-A ideia principal do sistema é fazer com que os milhares de emails que chegam para mim, sejam classificados todos de forma organizada,sabe? Para quando eu mesmo quiser olhar, eu vou nos marcadores e eu mesmo vejo,sabe?  A ideia principal aqui é a organização.
+A ideia principal do sistema é fazer com que os milhares de emails que chegam para mim, sejam classificados todos de forma organizada,sabe? Para quando quiser olhar,irei nos marcadores e eu mesmo vejo,sabe?  A ideia principal aqui é a organização.
 
 ## Ferramentas necessárias 
-- Gmail API e o ativamento no google CLOUD. 
+- Gmail API e o ativamento no console do google CLOUD. 
 - JDK 17 ou superior
 - Maven 3.9 ou superior
 ## Comandos
